@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+college_majors_2026.csv
+college_majors_2026_cleaned*.csv
