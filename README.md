@@ -18,4 +18,4 @@ Cleaning takes place entirely in the notebook; no cleaned CSV is saved. Financia
 
 ## Status
 
-Research questions and data cleaning complete. Exploratory data analysis is next.
+Research questions, data cleaning, and exploratory data analysis (RQ1–RQ3) complete.
